@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data (uncomment if data is too large)
+# data/*.csv
+# data/*.pkl
+
+# Models
+*.pth
+*.ckpt
+*.pkl
+
+# Results
+results/*.png
+results/*.pdf
+results/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MACE cache
+.cache/
